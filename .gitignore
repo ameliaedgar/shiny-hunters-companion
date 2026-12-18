@@ -1,0 +1,31 @@
+# Build results
+bin/
+obj/
+out/
+Debug/
+Release/
+x64/
+x86/
+
+# Visual Studio / IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.swp
+
+# NuGet packages
+packages/
+*.nupkg
+*.snupkg
+
+# Access lock files
+*.laccdb
+*.ldb
+
+# OS files
+.DS_Store
+Thumbs.db
